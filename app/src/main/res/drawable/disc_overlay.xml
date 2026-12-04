@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Grooves -->
+    <item android:width="250dp" android:height="250dp" android:gravity="center">
+        <shape android:shape="oval">
+            <stroke android:width="1dp" android:color="@color/cover_shadow" />
+        </shape>
+    </item>
+    <item android:width="215dp" android:height="215dp" android:gravity="center">
+        <shape android:shape="oval">
+            <stroke android:width="1dp" android:color="@color/cover_shadow" />
+        </shape>
+    </item>
+    <item android:width="180dp" android:height="180dp" android:gravity="center">
+        <shape android:shape="oval">
+            <stroke android:width="1dp" android:color="@color/cover_shadow" />
+        </shape>
+    </item>
+
+    <!-- Center label -->
+    <item android:width="90dp" android:height="90dp" android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/cover_disc_center" />
+        </shape>
+    </item>
+
+    <!-- Off-center glint: makes the rotation clearly visible -->
+    <item
+        android:width="12dp"
+        android:height="12dp"
+        android:gravity="top|center_horizontal"
+        android:top="95dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/cover_disc_hole" />
+        </shape>
+    </item>
+
+    <!-- Spindle hole -->
+    <item android:width="14dp" android:height="14dp" android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/bg_dark" />
+        </shape>
+    </item>
+</layer-list>

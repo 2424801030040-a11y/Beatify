@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/ctx_play_next" android:title="@string/ctx_play_next" />
+    <item android:id="@+id/ctx_add_queue" android:title="@string/ctx_add_queue" />
+    <item android:id="@+id/ctx_add_playlist" android:title="@string/ctx_add_playlist" />
+    <item android:id="@+id/ctx_like" android:title="@string/ctx_add_liked" />
+    <item android:id="@+id/ctx_details" android:title="@string/ctx_details" />
+    <item android:id="@+id/ctx_share" android:title="@string/ctx_share" />
+</menu>

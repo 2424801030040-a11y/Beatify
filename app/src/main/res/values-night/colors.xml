@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette tối đặc trưng Beatify -->
+    <color name="bg_primary">#0D1520</color>
+    <color name="surface_card">#162032</color>
+    <color name="surface_elevated">#1E293B</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="accent_primary">#38BDF8</color>
+    <color name="divider_color">#1E293B</color>
+    <color name="card_border">#223349</color>
+    <color name="surface_input">#182638</color>
+    <color name="surface_action">#1B2B40</color>
+    <color name="surface_bottom_nav">#0B121C</color>
+    <color name="nav_divider">#1F3047</color>
+    <color name="accent_container">#1E3A5F</color>
+    <color name="ripple_accent">#2638BDF8</color>
+    <color name="gradient_top">#1B3550</color>
+    <color name="status_scrim">#FF0D1520</color>
+    <color name="cover_shadow">#33000000</color>
+    <color name="cover_disc_center">#CC121212</color>
+    <color name="cover_disc_hole">#B3FFFFFF</color>
+    <color name="player_text_primary">#F8FAFC</color>
+    <color name="player_text_secondary">#CBD5E1</color>
+    <color name="player_bar_background">#0D1520</color>
+    <color name="player_nav_background">#0B121C</color>
+
+    <color name="bg_dark">@color/bg_primary</color>
+    <color name="bg_surface">@color/surface_bottom_nav</color>
+    <color name="card">@color/surface_card</color>
+    <color name="spotify_green">@color/accent_primary</color>
+    <color name="accent_blue_deep">#1D4ED8</color>
+    <color name="accent_blue_light">#0EA5E9</color>
+    <color name="seek_track">#33465D</color>
+    <color name="divider">@color/divider_color</color>
+    <color name="black">#07101A</color>
+    <color name="transparent">#00000000</color>
+</resources>

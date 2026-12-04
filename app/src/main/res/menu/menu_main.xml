@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- SubMenu: Sort Tracks (single-choice radio items) -->
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/sort_tracks"
+        app:showAsAction="ifRoom">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/sort_default" android:checked="true" android:title="@string/sort_default" />
+                <item android:id="@+id/sort_title" android:title="@string/sort_title" />
+                <item android:id="@+id/sort_artist" android:title="@string/sort_artist" />
+                <item android:id="@+id/sort_duration" android:title="@string/sort_duration" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_new_playlist"
+        android:icon="@drawable/ic_add_action"
+        android:title="@string/create_playlist"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_shuffle_all"
+        android:title="@string/shuffle_all"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_account"
+        android:title="@string/account_profile"
+        app:showAsAction="never" />
+</menu>

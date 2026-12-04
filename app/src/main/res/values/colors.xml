@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette sáng -->
+    <color name="bg_primary">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="accent_primary">#0284C7</color>
+    <color name="divider_color">#CBD5E1</color>
+    <color name="card_border">#CBD5E1</color>
+    <color name="surface_input">#E2E8F0</color>
+    <color name="surface_action">#E2E8F0</color>
+    <color name="surface_bottom_nav">#F1F5F9</color>
+    <color name="nav_divider">#CBD5E1</color>
+    <color name="accent_container">#E0F2FE</color>
+    <color name="ripple_accent">#300284C7</color>
+    <color name="gradient_top">#DCEBF5</color>
+    <color name="status_scrim">#FF0F172A</color>
+    <color name="cover_shadow">#33000000</color>
+    <color name="cover_disc_center">#990F172A</color>
+    <color name="cover_disc_hole">#B3FFFFFF</color>
+    <color name="player_text_primary">#F8FAFC</color>
+    <color name="player_text_secondary">#CBD5E1</color>
+    <color name="player_bar_background">#0D1520</color>
+    <color name="player_nav_background">#0B121C</color>
+
+    <!-- Tên màu tương thích với các layout/drawable hiện có -->
+    <color name="bg_dark">@color/bg_primary</color>
+    <color name="bg_surface">@color/surface_bottom_nav</color>
+    <color name="card">@color/surface_card</color>
+    <color name="spotify_green">@color/accent_primary</color>
+    <color name="accent_blue_deep">#1D4ED8</color>
+    <color name="accent_blue_light">#0EA5E9</color>
+    <color name="seek_track">#CBD5E1</color>
+    <color name="divider">@color/divider_color</color>
+    <color name="black">#07101A</color>
+    <color name="transparent">#00000000</color>
+</resources>

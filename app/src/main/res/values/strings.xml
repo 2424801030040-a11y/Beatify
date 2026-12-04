@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Beatify</string>
+
+    <!-- Lời chào -->
+    <string name="greeting_morning">Chào buổi sáng</string>
+    <string name="greeting_afternoon">Chào buổi chiều</string>
+    <string name="greeting_evening">Chào buổi tối</string>
+
+    <!-- Các mục ở Trang chủ -->
+    <string name="section_recent">Nghe gần đây</string>
+    <string name="section_made_for_you">Dành cho bạn</string>
+    <string name="section_trending">Thịnh hành</string>
+    <string name="section_all_songs">Tất cả bài hát</string>
+    <string name="mix_title">Tuyển chọn %1$s</string>
+    <string name="liked_songs">Bài hát đã thích</string>
+    <string name="song_count_one">1 bài hát</string>
+    <string name="song_count_many">%d bài hát</string>
+
+    <!-- Điều hướng -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_search">Tìm kiếm</string>
+    <string name="nav_library">Thư viện</string>
+
+    <!-- Tìm kiếm -->
+    <string name="search_hint">Bài hát hoặc nghệ sĩ</string>
+    <string name="browse_all">Duyệt tất cả</string>
+    <string name="search_results">Kết quả</string>
+    <string name="empty_search">Không tìm thấy bài hát nào.</string>
+    <string name="search_loading">Đang tìm bài hát trực tuyến…</string>
+    <string name="online_deezer_chart">Bảng xếp hạng Deezer • Nghe thử</string>
+    <string name="itunes_preview_credit">iTunes · Nghe thử 30 giây · Mở cửa hàng</string>
+    <string name="deezer_preview_credit">Deezer · Nghe thử 30 giây</string>
+    <string name="itunes_short_credit">· Nghe thử 30 giây</string>
+    <string name="deezer_short_credit">· Nghe thử 30 giây</string>
+
+    <!-- Thư viện -->
+    <string name="chip_playlists">Danh sách phát</string>
+    <string name="chip_songs">Bài hát</string>
+    <string name="chip_artists">Nghệ sĩ</string>
+    <string name="empty_collection">Chưa có gì ở đây.</string>
+    <string name="create_playlist">Tạo danh sách phát</string>
+    <string name="playlist_name_hint">Tên danh sách phát</string>
+    <string name="playlist_default_name">Danh sách phát của tôi #%d</string>
+    <string name="next">Tiếp</string>
+    <string name="create">Tạo</string>
+    <string name="delete">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="add_songs">Thêm bài hát</string>
+    <string name="new_playlist_item">+ Danh sách phát mới</string>
+    <string name="delete_playlist_message">Xóa danh sách phát này?</string>
+
+    <!-- Menu tùy chọn -->
+    <string name="sort_tracks">Sắp xếp bài hát</string>
+    <string name="sort_default">Thứ tự mặc định</string>
+    <string name="sort_title">Theo tên (A-Z)</string>
+    <string name="sort_artist">Theo nghệ sĩ</string>
+    <string name="sort_duration">Theo thời lượng</string>
+    <string name="shuffle_all">Phát ngẫu nhiên tất cả</string>
+
+    <!-- Menu ngữ cảnh (nhấn giữ) -->
+    <string name="ctx_play_next">Phát tiếp theo</string>
+    <string name="ctx_add_queue">Thêm vào hàng chờ</string>
+    <string name="ctx_add_playlist">Thêm vào danh sách phát</string>
+    <string name="ctx_add_liked">Thêm vào Bài hát đã thích</string>
+    <string name="ctx_remove_liked">Xóa khỏi Bài hát đã thích</string>
+    <string name="ctx_details">Xem chi tiết bài hát</string>
+    <string name="ctx_share">Chia sẻ</string>
+
+    <!-- Thông báo nhanh -->
+    <string name="toast_play_next">Sẽ phát tiếp theo</string>
+    <string name="toast_added_queue">Đã thêm vào hàng chờ</string>
+    <string name="toast_liked">Đã thêm vào Bài hát đã thích</string>
+    <string name="toast_unliked">Đã xóa khỏi Bài hát đã thích</string>
+    <string name="toast_added_playlist">Đã thêm vào danh sách phát</string>
+    <string name="toast_already_in_playlist">Bài hát đã có trong danh sách phát này</string>
+    <string name="toast_playlist_created">Đã tạo \"%1$s\"</string>
+    <string name="missing_audio">Thiếu tệp âm thanh cho \"%1$s\" trong res/raw. Xem README.md.</string>
+
+    <!-- Trình phát -->
+    <string name="now_playing">Đang phát</string>
+    <string name="lyrics">Lời bài hát</string>
+    <string name="lyrics_loading">Đang tải lời bài hát...</string>
+    <string name="lyrics_unavailable">Chưa có lời bài hát cho bài này.</string>
+    <string name="lyrics_optional">Lời bài hát (tùy chọn)</string>
+    <string name="play">Phát</string>
+    <string name="like">Thích</string>
+    <string name="liked">Đã thích</string>
+    <string name="shuffle_on">Phát ngẫu nhiên: Bật</string>
+    <string name="shuffle_off">Phát ngẫu nhiên: Tắt</string>
+    <string name="repeat_off">Lặp lại: Tắt</string>
+    <string name="repeat_all">Lặp lại: Tất cả</string>
+    <string name="repeat_one">Lặp lại: Một bài</string>
+
+    <!-- Hàng chờ -->
+    <string name="queue_title">Tiếp theo</string>
+    <string name="queue_now_playing">ĐANG PHÁT</string>
+    <string name="queue_next">TIẾP THEO TRONG HÀNG CHỜ</string>
+    <string name="queue_empty">Không còn bài nào trong hàng chờ.</string>
+
+    <!-- Hẹn giờ tắt -->
+    <string name="sleep_timer">Hẹn giờ tắt</string>
+    <string name="sleep_timer_title">Dừng phát sau…</string>
+    <string name="minutes_fmt">%d phút</string>
+    <string name="end_of_track">Hết bài hát</string>
+    <string name="sleep_timer_off">Hủy hẹn giờ</string>
+    <string name="sleep_timer_set">Đã hẹn giờ tắt sau %d phút</string>
+    <string name="sleep_end_set">Sẽ dừng phát sau bài hát này</string>
+    <string name="sleep_timer_cancelled">Đã hủy hẹn giờ</string>
+    <string name="sleep_timer_done">Hẹn giờ đã kết thúc. Đã tạm dừng phát.</string>
+    <string name="sleep_chip_time">Hẹn giờ tắt · còn %1$s · chạm để hủy</string>
+    <string name="sleep_chip_end">Dừng sau bài này · chạm để hủy</string>
+
+    <!-- Chi tiết bài hát -->
+    <string name="song_details">Chi tiết bài hát</string>
+    <string name="label_album">Album</string>
+    <string name="label_genre">Thể loại</string>
+    <string name="label_duration">Thời lượng</string>
+    <string name="label_year">Năm</string>
+    <string name="label_file">Tệp nguồn</string>
+    <string name="file_fmt">res/raw/%1$s</string>
+    <string name="credits">Thông tin sáng tác</string>
+    <string name="credit_artist">Nghệ sĩ chính</string>
+    <string name="credit_writer">Sáng tác</string>
+    <string name="credit_producer">Sản xuất</string>
+    <string name="credit_genre">Thể loại</string>
+    <string name="credit_album">Album</string>
+
+    <!-- Chia sẻ (Implicit Intent) -->
+    <string name="share_subject">Nghe thử bài hát này</string>
+    <string name="share_text">🎵 %1$s – %2$s (%3$s)\nĐang nghe trên Beatify</string>
+    <string name="share_chooser">Chia sẻ bài hát qua</string>
+
+    <!-- Mô tả nội dung (trợ năng) -->
+    <string name="cd_play_pause">Phát hoặc tạm dừng</string>
+    <string name="cd_next">Bài tiếp theo</string>
+    <string name="cd_previous">Bài trước</string>
+    <string name="cd_shuffle">Phát ngẫu nhiên</string>
+    <string name="cd_repeat">Lặp lại</string>
+    <string name="cd_like">Thích</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_info">Chi tiết bài hát</string>
+    <string name="cd_album_art">Ảnh bìa</string>
+    <string name="cd_clear">Xóa</string>
+
+    <!-- Tài khoản và tải nội dung -->
+    <string name="account_profile">Tài khoản</string>
+    <string name="auth_account_title">Tài khoản Beatify của bạn</string>
+    <string name="auth_account">Tài khoản Beatify</string>
+    <string name="auth_signed_in_subtitle">Thư viện của bạn đã đồng bộ với Supabase.</string>
+    <string name="auth_signed_out_subtitle">Đăng nhập để đồng bộ thư viện nhạc trên các thiết bị. Bạn vẫn có thể nghe nhạc với tư cách khách.</string>
+    <string name="auth_profile_fallback">Người yêu nhạc</string>
+    <string name="auth_done">Xong</string>
+    <string name="auth_guest">Tiếp tục với tư cách khách</string>
+    <string name="auth_sign_in">Đăng nhập</string>
+    <string name="auth_sign_up">Tạo tài khoản</string>
+    <string name="auth_sign_out">Đăng xuất</string>
+    <string name="auth_display_name">Tên hiển thị</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Mật khẩu</string>
+    <string name="auth_change_photo">Đổi ảnh đại diện</string>
+    <string name="auth_connecting">Đang kết nối an toàn…</string>
+    <string name="auth_upload_photo">Đang tải ảnh đại diện lên…</string>
+    <string name="auth_photo_updated">Đã cập nhật ảnh đại diện.</string>
+    <string name="auth_config_missing">Hãy thêm khóa sb_publishable của Supabase vào SupabaseConfig.java để bật tài khoản.</string>
+    <string name="auth_name_email_password_required">Vui lòng nhập tên, email và mật khẩu.</string>
+    <string name="auth_email_password_required">Vui lòng nhập email và mật khẩu.</string>
+    <string name="auth_key_missing">Chưa cấu hình khóa Supabase.</string>
+    <string name="upload_mp3">Tải lên MP3</string>
+    <string name="upload_playlist_cover">Tải ảnh bìa danh sách phát</string>
+    <string name="playlist_cover">Ảnh bìa danh sách phát</string>
+    <string name="upload_sign_in_title">Đăng nhập để tải nhạc</string>
+    <string name="upload_sign_in_message">Nhạc tải lên đám mây được liên kết với tài khoản Beatify. Bạn vẫn có thể nghe nhạc cục bộ khi dùng chế độ khách.</string>
+    <string name="uploading_playlist_cover">Đang tải ảnh bìa danh sách phát lên…</string>
+    <string name="playlist_cover_updated">Đã cập nhật ảnh bìa danh sách phát.</string>
+    <string name="choose_audio">Vui lòng chọn tệp âm thanh.</string>
+    <string name="read_audio_failed">Không thể đọc tệp âm thanh đã chọn.</string>
+    <string name="track_title_hint">Tên bài hát</string>
+    <string name="track_artist_hint">Nghệ sĩ</string>
+    <string name="untitled_track">Bài hát chưa có tên</string>
+    <string name="unknown_artist">Nghệ sĩ chưa xác định</string>
+    <string name="duration_prefix">Thời lượng: %1$s</string>
+    <string name="duration_unknown">Thời lượng: Không xác định</string>
+    <string name="reading_audio_metadata">Đang đọc thông tin tệp âm thanh…</string>
+    <string name="edit_song_info">Sửa thông tin bài hát</string>
+    <string name="edit_song_title_hint">Tên bài hát</string>
+    <string name="edit_song_artist_hint">Nghệ sĩ</string>
+    <string name="confirm_track_details">Kiểm tra thông tin bài hát trước khi tải lên.</string>
+    <string name="upload">Tải lên</string>
+    <string name="track_details_required">Vui lòng nhập tên bài hát và nghệ sĩ.</string>
+    <string name="uploading_full_audio">Đang tải toàn bộ bài hát lên…</string>
+    <string name="upload_added_to_library">Đã tải lên và thêm vào Nhạc đã tải lên.</string>
+    <string name="my_uploads">Nhạc đã tải lên</string>
+    <string name="upload_category">Bản tải lên</string>
+    <string name="genre_pop">Nhạc Pop</string>
+    <string name="genre_chill">Thư giãn</string>
+    <string name="genre_lofi">Lo-fi</string>
+    <string name="genre_workout">Tập luyện</string>
+    <string name="genre_indie">Nhạc Indie</string>
+    <string name="genre_hiphop">Nhạc Hip-hop</string>
+    <string name="auth_edit_display_name">Đổi tên hiển thị</string>
+    <string name="auth_stat_liked">Bài hát đã thích</string>
+    <string name="auth_stat_playlists">Danh sách phát</string>
+    <string name="auth_stat_uploads">Đã tải lên</string>
+    <string name="auth_sync">Đồng bộ dữ liệu đám mây</string>
+    <string name="auth_change_password">Đổi mật khẩu</string>
+    <string name="auth_clear_cache">Xóa bộ nhớ đệm</string>
+    <string name="auth_dark_mode">Chế độ tối (Dark Mode)</string>
+    <string name="auth_syncing">Đang đồng bộ thư viện…</string>
+    <string name="auth_sync_success">Đã đồng bộ dữ liệu mới nhất từ Supabase</string>
+    <string name="auth_sync_failed">Không thể đồng bộ dữ liệu. Hãy kiểm tra kết nối rồi thử lại.</string>
+    <string name="auth_new_display_name">Tên hiển thị mới</string>
+    <string name="auth_display_name_required">Tên hiển thị không được để trống.</string>
+    <string name="auth_display_name_updated">Đã cập nhật tên hiển thị</string>
+    <string name="auth_display_name_update_failed">Không thể cập nhật tên hiển thị. Hãy thử lại.</string>
+    <string name="auth_new_password">Mật khẩu mới</string>
+    <string name="auth_confirm_new_password">Xác nhận mật khẩu mới</string>
+    <string name="auth_password_min_length">Mật khẩu phải có ít nhất 6 ký tự.</string>
+    <string name="auth_password_mismatch">Hai mật khẩu không khớp.</string>
+    <string name="auth_password_changed">Đã cập nhật mật khẩu.</string>
+    <string name="auth_password_change_failed">Không thể đổi mật khẩu. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="auth_clear_cache_message">Thao tác này sẽ xóa lời bài hát đã lưu và các tệp tạm. Thư viện và tài khoản của bạn vẫn được giữ nguyên.</string>
+    <string name="auth_cache_cleared">Đã dọn dẹp bộ nhớ đệm</string>
+    <string name="save">Lưu</string>
+</resources>
